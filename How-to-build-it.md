@@ -1,8 +1,8 @@
 ## What you need
 A [kit](https://www.tindie.com/products/philibertc/pellet-heater-controller/) or:
-- An ESP8266 (I recommend the D1 Mini). (approx. 5€)
-- 3 PC817. (less than 4€ for 10pcs)
-- 3 510 Ohms resistors. (less than 2€ for 100pcs)
+- An ESP8266 module (I recommend the D1 Mini). (approx. 5€)
+- 3 PC817 or compatible (I use LTV-817A). (less than 4€ for 10pcs)
+- 3 470 Ohms resistors. (less than 2€ for 100pcs)
 - That's all!
 
 ## The circuit
