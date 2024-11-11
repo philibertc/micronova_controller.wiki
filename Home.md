@@ -11,3 +11,5 @@ New contributions will be welcome for other languages.
 - [Configuring MQTT on your home automation server](https://github.com/philibertc/micronova_controller/wiki/Configuring-MQTT-on-your-home-automation-server)
 - [Powering the circuit](https://github.com/philibertc/micronova_controller/wiki/Powering-the-circuit)
 - [Known issues](https://github.com/philibertc/micronova_controller/wiki/Known-issues)
+- [User guide for the PCB kit (en)](https://github.com/philibertc/micronova_controller/wiki/User-guide-for-the-PCB-kit-(english))
+- [User guide for the PCB kit (fr)](https://github.com/philibertc/micronova_controller/wiki/User-guide-for-the-PCB-kit-(français))
