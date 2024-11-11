@@ -65,5 +65,5 @@ The documentation is regularly updated here: github.com/philibertc/micronova_con
 
 ### Any problem or question?
 
-There's a new Discord server for mutual aid: https://discord.gg/53VeD9RBws  
+There's a new Discord server for mutual aid: [Invite here](https://github.com/philibertc/micronova_controller/discussions/63)  
 Do not hesitate to contact me via Tindie. You can also create a public discussion on GitHub (github.com/philibertc/micronova_controller/discussions/).
