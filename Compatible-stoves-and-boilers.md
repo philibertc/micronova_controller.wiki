@@ -64,4 +64,5 @@ all stoves equipped with Micronova mainboard.
 - Solius Geres
 - L'Asolana Marina
 - Palladio Europa
+- Artel Idro Slim
 </details>
