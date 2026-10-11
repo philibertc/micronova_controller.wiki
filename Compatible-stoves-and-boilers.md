@@ -56,6 +56,7 @@ all stoves equipped with Micronova mainboard.
 - Kalor Compact (boiler, fumesTempAddr 0xFF, flamePowerAddr 0x37)
 - ITC Layma (boiler, fumesTempAddr 0x5A, no water pressure value available)
 - Piazetta P958D
+- Piazetta P955
 - Piazetta Line
 - ETNA Giulia EVO (Micronova J042, fumes temp and power reading doesn't work for the moment)
 - Extraflame Teodora Evo (at least turning on works)
